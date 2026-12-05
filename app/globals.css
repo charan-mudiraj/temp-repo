@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  --background: #f3f5f8;
+  --surface: #fff;
+  --text: #172338;
+  --muted: #526174;
+  --border: #dbe2eb;
+  --brand: #143763;
+  --brand-hover: #1e4f87;
+  --focus: #216bbb;
+  --warning: #955012;
+  --warning-text: #783c08;
+  --warning-bg: #fff1dc;
+  --radius: 12px;
+  --header-height: 65px;
+  --header-padding: 10px;
+  --header-offset: calc(var(--header-height) + 2 * var(--header-padding) + 1px);
+  scroll-padding-top: var(--header-offset);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: var(--brand);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #d5e6ff;
+  color: #123660;
+}
